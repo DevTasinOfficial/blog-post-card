@@ -1,0 +1,45 @@
+
+body{
+    background-color:#f7efef;
+ font-family: "Poppins", sans-serif;
+}
+.blog-post-card{
+    background-color:#fff;
+    width: 400px;
+    border-radius:12px;
+    text-align: center;
+    margin: auto;
+    margin-top: 50px;
+}
+.post-img{
+    width:100%;
+    height: auto;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    border-bottom: 1px solid #e5e7eb;
+}
+.post-content{
+    padding: 20px;
+}
+.post-title{
+    color:green;
+    margin: 20px;
+}
+.post-excerpt{
+    color: gray;
+    margin: 20px;
+}
+a{
+    text-decoration: none;
+}
+.read-more{
+    margin-top: 0px;
+    color: white;
+    background-color: rgb(41, 38, 38);
+    padding:20px;
+    border-radius: 8px;
+    display: inline-block;
+}
+.read-more:hover{
+    background-color: rgb(77, 72, 72);
+}
